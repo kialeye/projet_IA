@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Todo App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <h2>📋 Smart Todo</h2>
+    <button id="filterAll">Toutes</button>
+    <button id="filterActive">Actives</button>
+    <button id="filterCompleted">Terminées</button>
+    <hr>
+    <button id="deleteAllBtn">🗑 Supprimer tout</button>
+    <button id="darkModeToggle">🌙 Mode sombre</button>
+  </div>
+
+  <!-- CONTENU PRINCIPAL -->
+  <div class="main">
+    <h1>Gestionnaire de tâches</h1>
+    <div class="clock" id="clock"></div>
+
+    <!-- Ajout tâche -->
+    <div class="card">
+      <h3>Ajouter une tâche</h3>
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Nouvelle tâche">
+        <button id="addTaskBtn">Ajouter</button>
+      </div>
+    </div>
+
+    <!-- Liste -->
+    <div class="card">
+      <h3>Liste des tâches</h3>
+      <div id="taskCounter">0 tâche(s)</div>
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
